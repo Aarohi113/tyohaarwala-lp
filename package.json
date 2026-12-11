@@ -1,0 +1,15 @@
+{
+  "name": "tyohaarwala-lp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tyohaarwala wholesale and custom t-shirt landing page ready for Vercel deployment",
+  "scripts": {
+    "dev": "vercel dev",
+    "preview": "npx serve .",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "serve": "^14.2.8",
+    "vercel": "^69.0.0"
+  }
+}
